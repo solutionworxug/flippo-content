@@ -1,0 +1,4 @@
+# Keine EOL-Normalisierung: GitHub Pages liefert Blob-Bytes aus, und index.json
+# referenziert sha256/sizeBytes der exakten Datei-Bytes. Jede Konvertierung
+# wuerde die Hashes ungueltig machen.
+* -text

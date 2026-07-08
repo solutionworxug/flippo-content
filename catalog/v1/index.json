@@ -1,0 +1,3622 @@
+{
+    "formatVersion":  1,
+    "catalogVersion":  1,
+    "generatedAt":  "2026-07-08T11:50:16Z",
+    "packs":  [
+                  {
+                      "id":  "de-adjektive",
+                      "kind":  "themeset",
+                      "title":  "Adjektive",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5736,
+                      "sha256":  "dc2901acf04504fc4ee919937867a99f3cbd5148944972c5fe8190a35ec84547",
+                      "url":  "packs/de-adjektive-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-adverbien",
+                      "kind":  "themeset",
+                      "title":  "Adverbien",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5870,
+                      "sha256":  "95a5c6c9f18504bb56655163083d8988ce85b951d5f4bbc96022c49eac926ef6",
+                      "url":  "packs/de-adverbien-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-alltag-routine",
+                      "kind":  "themeset",
+                      "title":  "Alltag Routine",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6520,
+                      "sha256":  "c3ea1ea4ae2f42f7953245d60d5b6bd8f6c1c32d707b1c10f0285aae7d279ac5",
+                      "url":  "packs/de-alltag-routine-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-arbeit-und-studium",
+                      "kind":  "themeset",
+                      "title":  "Arbeit und Studium",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6471,
+                      "sha256":  "7848d8efc3cca6113cd1864dfc7d7fce1e7b3b46d259404635cacfe00b1eedf8",
+                      "url":  "packs/de-arbeit-und-studium-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-arztbesuch",
+                      "kind":  "themeset",
+                      "title":  "Arztbesuch",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6300,
+                      "sha256":  "cd812968b4c7263a127d81f0400212537de34a9c5d6078485f56f4d434e3c8dc",
+                      "url":  "packs/de-arztbesuch-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-assessoirs",
+                      "kind":  "themeset",
+                      "title":  "Assessoirs",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6494,
+                      "sha256":  "2d8dd78c7e492e405259eb094c17e585b2c5de50dd0ac83dc5f9c9190cd3cec0",
+                      "url":  "packs/de-assessoirs-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-charaktereigenschaften",
+                      "kind":  "themeset",
+                      "title":  "Charaktereigenschaften",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6005,
+                      "sha256":  "7e0d3d94b019d394f6b4f46b7c331af235f44aef6d6b2f0cc1eb125b69ce5080",
+                      "url":  "packs/de-charaktereigenschaften-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-einkaufen",
+                      "kind":  "themeset",
+                      "title":  "Einkaufen",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6369,
+                      "sha256":  "5686f851557e80a1b690180e1d9052b370f00f56cd80ac2ebeb25b952ec73dca",
+                      "url":  "packs/de-einkaufen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-emotionen",
+                      "kind":  "themeset",
+                      "title":  "Emotionen",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6391,
+                      "sha256":  "b19007b63ca295c3b71a606e839fad9e44962a67d1609b8c25fc2028c2131d71",
+                      "url":  "packs/de-emotionen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-familie-und-freunde",
+                      "kind":  "themeset",
+                      "title":  "Familie und Freunde",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6341,
+                      "sha256":  "492a99721a5d33bac43723aee78fdc418e8ae8abc24a331bce317ef748b94904",
+                      "url":  "packs/de-familie-und-freunde-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-farben",
+                      "kind":  "themeset",
+                      "title":  "Farben",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5905,
+                      "sha256":  "5503c8f2eefa1c8ffa033b072a1a818844f919acf8c42ec99c813bc304918c49",
+                      "url":  "packs/de-farben-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-frageworter",
+                      "kind":  "themeset",
+                      "title":  "Fragewörter",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5847,
+                      "sha256":  "98ce4b8c07be837f3d429c2c682a87c9ab30c5c38b47d1e25f1c8cedb3ce371c",
+                      "url":  "packs/de-frageworter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-getranke",
+                      "kind":  "themeset",
+                      "title":  "Getränke",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6352,
+                      "sha256":  "313e4c6a7f86fe320e5ae65613036c92e8852fa866fffc7329bc6d4c021df189",
+                      "url":  "packs/de-getranke-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-hotel",
+                      "kind":  "themeset",
+                      "title":  "Hotel",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6507,
+                      "sha256":  "cfd961f6b093ed808eaa00677b50a02f90645710257b1e41c09b25accdab259a",
+                      "url":  "packs/de-hotel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-kleidung",
+                      "kind":  "themeset",
+                      "title":  "Kleidung",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6275,
+                      "sha256":  "440d63aa11ba8c569c5aa4220b594e617f2191b5de579cfc34a6af7ba7516455",
+                      "url":  "packs/de-kleidung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-kochen-backen",
+                      "kind":  "themeset",
+                      "title":  "Kochen Backen",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6230,
+                      "sha256":  "8979cdc0c265d42dc4fc52a679d885e7de4207d9fc8950d0b7b10bc9dd88dc75",
+                      "url":  "packs/de-kochen-backen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-korper",
+                      "kind":  "themeset",
+                      "title":  "Körper",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5999,
+                      "sha256":  "10226cef966a8ef945481a020dc279c4fce96a60890f508b9a190fcc31010596",
+                      "url":  "packs/de-korper-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-lebensmittel",
+                      "kind":  "themeset",
+                      "title":  "Lebensmittel",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6098,
+                      "sha256":  "2346d75b608a1b3773b09aef0739d336497cf5431d647ffcf1c326b1ffe458b6",
+                      "url":  "packs/de-lebensmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-musik-und-kultur",
+                      "kind":  "themeset",
+                      "title":  "Musik und Kultur",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6326,
+                      "sha256":  "6ef5686d445bb9bdb59d0402f7decbae362a127e972395102f64c910d97c8939",
+                      "url":  "packs/de-musik-und-kultur-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-natur-und-wetter",
+                      "kind":  "themeset",
+                      "title":  "Natur und Wetter",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6161,
+                      "sha256":  "71fc5f953f50dfe23b054b42d3dbab974b29000173afa0e71c94dcf58f97975f",
+                      "url":  "packs/de-natur-und-wetter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-obst-und-gemuse",
+                      "kind":  "themeset",
+                      "title":  "Obst und Gemüse",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6276,
+                      "sha256":  "d6ef41e1060bbd77130467e3503eb0fdd2f6ef0e7529c8392e42bad6c8a83576",
+                      "url":  "packs/de-obst-und-gemuse-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-personenbeschreibungen",
+                      "kind":  "themeset",
+                      "title":  "Personenbeschreibungen",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6254,
+                      "sha256":  "9790065501cc18b9146e3965afadcbe412455e916db0337010d8fc3778d9422c",
+                      "url":  "packs/de-personenbeschreibungen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-praposition",
+                      "kind":  "themeset",
+                      "title":  "Präposition",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6133,
+                      "sha256":  "c61692f06c23fcca16e36aed06109b4fc7e372e103080ce52695a7befeda85ae",
+                      "url":  "packs/de-praposition-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-reise-und-urlaub",
+                      "kind":  "themeset",
+                      "title":  "Reise und Urlaub",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6332,
+                      "sha256":  "449c486fc2fa4a701df4811eae9a6b57c4f1d9ef844cb9571dbc88e235cd71a9",
+                      "url":  "packs/de-reise-und-urlaub-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-restaurant",
+                      "kind":  "themeset",
+                      "title":  "Restaurant",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6319,
+                      "sha256":  "7b4bac80b710598e1ee57eb1a6703bc0ec9bf3ca2adce8b363649e3c30dc1927",
+                      "url":  "packs/de-restaurant-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-schule",
+                      "kind":  "themeset",
+                      "title":  "Schule",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6235,
+                      "sha256":  "d3719a7d1937f42db940d2caad1534bafe616be78d88845189fbebfb0f78097b",
+                      "url":  "packs/de-schule-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-sport-und-freizeit",
+                      "kind":  "themeset",
+                      "title":  "Sport und Freizeit",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6064,
+                      "sha256":  "fb019ab985070fe7374932c6b957ea3134c39683760d7275bee6378d1c01056a",
+                      "url":  "packs/de-sport-und-freizeit-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-stadt",
+                      "kind":  "themeset",
+                      "title":  "Stadt",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6306,
+                      "sha256":  "90e31277948603289b9a975a6c8374012d1cbcdb56858e8219f3f7fd8d342ea6",
+                      "url":  "packs/de-stadt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-telefon-und-internet",
+                      "kind":  "themeset",
+                      "title":  "Telefon und Internet",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6315,
+                      "sha256":  "6d0ac78dca9a8ce540790afb1aaa60349f5612ae36ba3293009ac700ee1c12e5",
+                      "url":  "packs/de-telefon-und-internet-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-textarten",
+                      "kind":  "themeset",
+                      "title":  "Textarten",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6306,
+                      "sha256":  "3a2234dc59a91ac5c0238fddd99bef6df19cc949524bb8e425e07e1902e74ffe",
+                      "url":  "packs/de-textarten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-tierwelt",
+                      "kind":  "themeset",
+                      "title":  "Tierwelt",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6008,
+                      "sha256":  "9320b436022e996b5433b1589e78b60b94ff195feeecca63e86bf8ea0b6a3213",
+                      "url":  "packs/de-tierwelt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-transportmittel",
+                      "kind":  "themeset",
+                      "title":  "Transportmittel",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  29,
+                      "sizeBytes":  6089,
+                      "sha256":  "10d71fe89267d3f953058414ae36c21c49a219f68623ef5b72c4eb099bba7cf4",
+                      "url":  "packs/de-transportmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-verben-alltag",
+                      "kind":  "themeset",
+                      "title":  "Verben Alltag",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6296,
+                      "sha256":  "da84f1596c2f02483d63cb45ff8f1a5b5cea0cb37aa2d609bda996c853663609",
+                      "url":  "packs/de-verben-alltag-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-verben-bewegung",
+                      "kind":  "themeset",
+                      "title":  "Verben Bewegung",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6285,
+                      "sha256":  "2e515dcd4b74a3c0ee5690513c2c712fbcf3ca9d9365f98a3ffedf4c16d47690",
+                      "url":  "packs/de-verben-bewegung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-verben-kommunikation",
+                      "kind":  "themeset",
+                      "title":  "Verben Kommunikation",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6203,
+                      "sha256":  "5cc7e10c4db96c13d300c605ffc8e2f945c3d3ab0f619b51816285b84f6300de",
+                      "url":  "packs/de-verben-kommunikation-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-verkehr",
+                      "kind":  "themeset",
+                      "title":  "Verkehr",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6249,
+                      "sha256":  "14c69c4535d69a8a7ee4ccbd7240b545a32bd83c0c42a43aa26d307a9628f332",
+                      "url":  "packs/de-verkehr-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-wochen-monate-feste",
+                      "kind":  "themeset",
+                      "title":  "Wochen Monate Feste",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6165,
+                      "sha256":  "56464b8fb42e0fdf8e0892f93948913918d5539087859c949f3e0f8110c71103",
+                      "url":  "packs/de-wochen-monate-feste-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-wohnungseinrichtung",
+                      "kind":  "themeset",
+                      "title":  "Wohnungseinrichtung",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  31,
+                      "sizeBytes":  6378,
+                      "sha256":  "d44a987f3193d89d00aed805791106e70ef3cb99027197a853735d2b51d849d6",
+                      "url":  "packs/de-wohnungseinrichtung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-zahlen",
+                      "kind":  "themeset",
+                      "title":  "Zahlen",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5804,
+                      "sha256":  "5f8cb3be2ad91fe939eb1c7b6e2681407009a39f9f3a875230fbb7612205e457",
+                      "url":  "packs/de-zahlen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "de-zeiten",
+                      "kind":  "themeset",
+                      "title":  "Zeiten",
+                      "sourceLanguage":  "Deutsch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5985,
+                      "sha256":  "bfb28ebe2b589476a4a7d7c3f30d097d1a961f6bbc73cd1b558f2ed2c6e8b5f9",
+                      "url":  "packs/de-zeiten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-adjektive",
+                      "kind":  "themeset",
+                      "title":  "Adjektive",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5573,
+                      "sha256":  "0564bad8f1e130a390e4df9932a7a9b8421de8454d860d2f9ff1fc38e9fee353",
+                      "url":  "packs/en-adjektive-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-adverbien",
+                      "kind":  "themeset",
+                      "title":  "Adverbien",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5793,
+                      "sha256":  "0d2f7397a3773c2beaac0e4e8d94e1559c8c79755e327245135e766a4e47d8bd",
+                      "url":  "packs/en-adverbien-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-alltag-routine",
+                      "kind":  "themeset",
+                      "title":  "Alltag Routine",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6687,
+                      "sha256":  "ea44e3590bdf8b91c8c9fb42f091397503defd509638eb9586f6725cb6bb0e13",
+                      "url":  "packs/en-alltag-routine-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-arbeit-und-studium",
+                      "kind":  "themeset",
+                      "title":  "Arbeit und Studium",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6311,
+                      "sha256":  "fcccdb2bd7b01a64b898717c8385d270caf5320c3fbcf301b176c23de4e128a1",
+                      "url":  "packs/en-arbeit-und-studium-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-arztbesuch",
+                      "kind":  "themeset",
+                      "title":  "Arztbesuch",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6063,
+                      "sha256":  "33d2abea4048449345896babab4dd0730f3a17566e8830b59bc19c5c55a68bb8",
+                      "url":  "packs/en-arztbesuch-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-assessoirs",
+                      "kind":  "themeset",
+                      "title":  "Assessoirs",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6402,
+                      "sha256":  "2e494aa2e3ef13d95e340c5e6b9083bf85d6c2b25b71bac6e4ec4fd2129e2327",
+                      "url":  "packs/en-assessoirs-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-charaktereigenschaften",
+                      "kind":  "themeset",
+                      "title":  "Charaktereigenschaften",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5836,
+                      "sha256":  "0448966d8fe608a3e53da55cb06740b56badf30f8286c5e327a3993b75b7ed7e",
+                      "url":  "packs/en-charaktereigenschaften-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-einkaufen",
+                      "kind":  "themeset",
+                      "title":  "Einkaufen",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6577,
+                      "sha256":  "1e2c45cb02f86c5fcb1ed6b04738fec03a01095024aac055c69b32e2ecbbb8b4",
+                      "url":  "packs/en-einkaufen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-emotionen",
+                      "kind":  "themeset",
+                      "title":  "Emotionen",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6602,
+                      "sha256":  "82254edb480ac37db63bf09ff7c1d4dfff19d7a41eaa5987a5a6f2dc994985f5",
+                      "url":  "packs/en-emotionen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-familie-und-freunde",
+                      "kind":  "themeset",
+                      "title":  "Familie und Freunde",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6238,
+                      "sha256":  "5faf74f57f2e0636e523c29af3c6dd98dd4c5518bd9bc68f482163cf7d4f8811",
+                      "url":  "packs/en-familie-und-freunde-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-farben",
+                      "kind":  "themeset",
+                      "title":  "Farben",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5794,
+                      "sha256":  "81f9b698839996f49b7842472282f2d9b725c106eb4a09f7a68a824a2c09576d",
+                      "url":  "packs/en-farben-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-frageworter",
+                      "kind":  "themeset",
+                      "title":  "Fragewörter",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5799,
+                      "sha256":  "371c4913db0e4429b04ce1aa281d3576fde8eb09b505730083de4d1a8f77a9a6",
+                      "url":  "packs/en-frageworter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-getranke",
+                      "kind":  "themeset",
+                      "title":  "Getränke",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6264,
+                      "sha256":  "f4272f678e7185b0f9d5ede923958ffde23a5a4eb7804cf90588860abdda4e24",
+                      "url":  "packs/en-getranke-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-hotel",
+                      "kind":  "themeset",
+                      "title":  "Hotel",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6385,
+                      "sha256":  "d226c8822c3bf2d6f226a385b5ebac43a8cfef7b5534798e25414225894b7a3d",
+                      "url":  "packs/en-hotel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-kleidung",
+                      "kind":  "themeset",
+                      "title":  "Kleidung",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6130,
+                      "sha256":  "29945e901e9b6458b767ed8b59770d7cb28783c325cf3c3897d4d271f477fcb5",
+                      "url":  "packs/en-kleidung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-kochen-backen",
+                      "kind":  "themeset",
+                      "title":  "Kochen Backen",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6764,
+                      "sha256":  "5e6b0d12825c3903b93e4431800704ac26caaf7832952ef30f71595159ec62bf",
+                      "url":  "packs/en-kochen-backen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-korper",
+                      "kind":  "themeset",
+                      "title":  "Körper",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5812,
+                      "sha256":  "8577f0aa4d9484f29011a352ac781ee5e5a1aa97ea73b09a7374bfef10a95692",
+                      "url":  "packs/en-korper-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-lebensmittel",
+                      "kind":  "themeset",
+                      "title":  "Lebensmittel",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5932,
+                      "sha256":  "de51fe9085a804fae80569d8dc21bfe007a7969291e934a1c58e24d150e704ac",
+                      "url":  "packs/en-lebensmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-musik-und-kultur",
+                      "kind":  "themeset",
+                      "title":  "Musik und Kultur",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6153,
+                      "sha256":  "c17e984d33fdb335dafec0b740bf380e0a786be574269ece5e68824b4ba15430",
+                      "url":  "packs/en-musik-und-kultur-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-natur-und-wetter",
+                      "kind":  "themeset",
+                      "title":  "Natur und Wetter",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6094,
+                      "sha256":  "9509b52f8934bdfb89f730a3fac5935ed4507255dd1eb455ee29bece31a8ebd9",
+                      "url":  "packs/en-natur-und-wetter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-obst-und-gemuse",
+                      "kind":  "themeset",
+                      "title":  "Obst und Gemüse",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6155,
+                      "sha256":  "00319a23c9f56992628685e453244f996cdc136e4446fcb464191dc3e27d9e65",
+                      "url":  "packs/en-obst-und-gemuse-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-personenbeschreibungen",
+                      "kind":  "themeset",
+                      "title":  "Personenbeschreibungen",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6192,
+                      "sha256":  "0eb44333f1a4edcfc073cf4d3e535a0f9e467c05ae3767171a9d166866635760",
+                      "url":  "packs/en-personenbeschreibungen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-praposition",
+                      "kind":  "themeset",
+                      "title":  "Präposition",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6006,
+                      "sha256":  "50cb3633da717cb0b0f1f80af59474794ba78e35eeb7f939404bccf4f74c7aa5",
+                      "url":  "packs/en-praposition-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-reise-und-urlaub",
+                      "kind":  "themeset",
+                      "title":  "Reise und Urlaub",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6322,
+                      "sha256":  "27e9cbd95a6714b2ef8d08a577a0ee052e0b4b56e41a05ea9e4b3ecf1e482de0",
+                      "url":  "packs/en-reise-und-urlaub-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-restaurant",
+                      "kind":  "themeset",
+                      "title":  "Restaurant",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6276,
+                      "sha256":  "7467d6f0b273824d12f4a399689baf51cf50e240a9fa22c403d475b2c734f7bd",
+                      "url":  "packs/en-restaurant-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-schule",
+                      "kind":  "themeset",
+                      "title":  "Schule",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6098,
+                      "sha256":  "8695aaac5116e438b2961a1da17656ddfe664a1a620fae3c97f8d381d042c05c",
+                      "url":  "packs/en-schule-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-sport-und-freizeit",
+                      "kind":  "themeset",
+                      "title":  "Sport und Freizeit",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6112,
+                      "sha256":  "045550ec7954c5c74c93f683d0c498046d2950009fd7fe959b0bd13c497d93ab",
+                      "url":  "packs/en-sport-und-freizeit-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-stadt",
+                      "kind":  "themeset",
+                      "title":  "Stadt",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6314,
+                      "sha256":  "19b519deeaa9776f2cc737eb1c4ed8fa2992aa8fb6b21e0e5603b09e6605bb90",
+                      "url":  "packs/en-stadt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-telefon-und-internet",
+                      "kind":  "themeset",
+                      "title":  "Telefon und Internet",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6243,
+                      "sha256":  "5e051eb7a99d47be7ac7d43d3c4ce08ae66871f1f0b1b60b1e629999a393974c",
+                      "url":  "packs/en-telefon-und-internet-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-textarten",
+                      "kind":  "themeset",
+                      "title":  "Textarten",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6252,
+                      "sha256":  "88869431f945ecd5628af8db2565cbddfa2c4acf7256b81a81f956d5c56be34e",
+                      "url":  "packs/en-textarten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-tierwelt",
+                      "kind":  "themeset",
+                      "title":  "Tierwelt",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5902,
+                      "sha256":  "795478001aacea94600c3d7bb0721a675849afc8514cd1f19c883110576b837c",
+                      "url":  "packs/en-tierwelt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-transportmittel",
+                      "kind":  "themeset",
+                      "title":  "Transportmittel",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  29,
+                      "sizeBytes":  6012,
+                      "sha256":  "c92abeaa140a9818af434c08be8e5fe872e786b92fd681255bcb97d9ed3c1222",
+                      "url":  "packs/en-transportmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-verben-alltag",
+                      "kind":  "themeset",
+                      "title":  "Verben Alltag",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6172,
+                      "sha256":  "8742bc24d9b3ca9ae2512509dc89a2c55cb03d153875aeef526f2c47f78200e8",
+                      "url":  "packs/en-verben-alltag-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-verben-bewegung",
+                      "kind":  "themeset",
+                      "title":  "Verben Bewegung",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6160,
+                      "sha256":  "d6c9094e24003da767c74579c721f7ad90fb22d08bba4d65e2d78bf8a25399c7",
+                      "url":  "packs/en-verben-bewegung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-verben-kommunikation",
+                      "kind":  "themeset",
+                      "title":  "Verben Kommunikation",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6106,
+                      "sha256":  "3ff5611157a4d3ea6abd421f843c60ac02f17f712fee443f8d6ae9f42dcc2d0b",
+                      "url":  "packs/en-verben-kommunikation-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-verkehr",
+                      "kind":  "themeset",
+                      "title":  "Verkehr",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6144,
+                      "sha256":  "70f401a07f2a2e1cc6293f1cf48181c02c996a9d012f386575c8c3f10407419e",
+                      "url":  "packs/en-verkehr-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-werkzeuge",
+                      "kind":  "themeset",
+                      "title":  "Werkzeuge",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  15,
+                      "sizeBytes":  2447,
+                      "sha256":  "8e77bc2895bfd8e67a6327dd172c5f0b39f31a238bd54525989de99212768d57",
+                      "url":  "packs/en-werkzeuge-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-wochen-monate-feste",
+                      "kind":  "themeset",
+                      "title":  "Wochen Monate Feste",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6116,
+                      "sha256":  "7681947d4d997a8491d42a6f80369b3021c92168a9a7922a536d198756b4c856",
+                      "url":  "packs/en-wochen-monate-feste-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-wohnungseinrichtung",
+                      "kind":  "themeset",
+                      "title":  "Wohnungseinrichtung",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  31,
+                      "sizeBytes":  6346,
+                      "sha256":  "d6dc0076cd6ddc677446f8f73ce49349c9a89c1fdd60665633989500a5293cd4",
+                      "url":  "packs/en-wohnungseinrichtung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-zahlen",
+                      "kind":  "themeset",
+                      "title":  "Zahlen",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5729,
+                      "sha256":  "d63369ff02f1da3b7165d0b9fa17cee81ca5582226204ecaaccd314e8ceaf375",
+                      "url":  "packs/en-zahlen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "en-zeiten",
+                      "kind":  "themeset",
+                      "title":  "Zeiten",
+                      "sourceLanguage":  "Englisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5890,
+                      "sha256":  "84fc94fb4311ed9c6ed6f8b72e6bb30f3629362712da0aeb5ea8e350aaca67b2",
+                      "url":  "packs/en-zeiten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-adjektive",
+                      "kind":  "themeset",
+                      "title":  "Adjektive",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5625,
+                      "sha256":  "4678b6d21f5bdcbe1bc04a09ee689a900da40791661e8b7813dc29562e8a6aed",
+                      "url":  "packs/es-adjektive-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-adverbien",
+                      "kind":  "themeset",
+                      "title":  "Adverbien",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5792,
+                      "sha256":  "d4b50e257ef895db6b3457df8da81f3aa4486f4598570c3a82db9a909a12124a",
+                      "url":  "packs/es-adverbien-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-alltag-routine",
+                      "kind":  "themeset",
+                      "title":  "Alltag Routine",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6842,
+                      "sha256":  "1e6fde69b445790c0fb0b2d54b31740d003f52ad57da347cf2fb1f2891400966",
+                      "url":  "packs/es-alltag-routine-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-arbeit-und-studium",
+                      "kind":  "themeset",
+                      "title":  "Arbeit und Studium",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6360,
+                      "sha256":  "1b52d0710c74399e8546e3c8777512f9ae7b1309633c6e4bf5014f9b2ba7d3e5",
+                      "url":  "packs/es-arbeit-und-studium-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-arztbesuch",
+                      "kind":  "themeset",
+                      "title":  "Arztbesuch",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6531,
+                      "sha256":  "bd8d9aeb86df80f38d8cd6f758b498282d96ddccff9ec71d793bd0bbf8bb1eef",
+                      "url":  "packs/es-arztbesuch-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-assessoirs",
+                      "kind":  "themeset",
+                      "title":  "Assessoirs",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6475,
+                      "sha256":  "694a9c39c86d9e7272af5756a54ffd461109cf175b5f564a6937886173faa6ec",
+                      "url":  "packs/es-assessoirs-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-charaktereigenschaften",
+                      "kind":  "themeset",
+                      "title":  "Charaktereigenschaften",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6041,
+                      "sha256":  "0e55b0c6163bbc6548ecd46e623491ee5b24a7876564a27b44152452bda4ec1a",
+                      "url":  "packs/es-charaktereigenschaften-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-einkaufen",
+                      "kind":  "themeset",
+                      "title":  "Einkaufen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6844,
+                      "sha256":  "1529f22309265d4df01e7d729b43f763eee5f592ed2e75240ae9b5fa39263971",
+                      "url":  "packs/es-einkaufen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-emotionen",
+                      "kind":  "themeset",
+                      "title":  "Emotionen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  7786,
+                      "sha256":  "cfbb57696384870b3df8c1b8fc9847f4a5269a5b8715ac88f89d06b99deb63c1",
+                      "url":  "packs/es-emotionen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-adjektive",
+                      "kind":  "themeset",
+                      "title":  "Adjektive",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5593,
+                      "sha256":  "e9e7c070b3c41dedbb226aa282b17999356a01b57c2c430db4ca145c9e6f6238",
+                      "url":  "packs/esen-adjektive-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-adverbien",
+                      "kind":  "themeset",
+                      "title":  "Adverbien",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5719,
+                      "sha256":  "6113dcdb98e8505b62143440030585a1b716846154705e6c90e38fca292209ed",
+                      "url":  "packs/esen-adverbien-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-alltag-routine",
+                      "kind":  "themeset",
+                      "title":  "Alltag Routine",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6587,
+                      "sha256":  "76fddccb2b659eeab1e36afeb1c9126ed414e0f8589908805f94e0565316d903",
+                      "url":  "packs/esen-alltag-routine-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-arbeit-und-studium",
+                      "kind":  "themeset",
+                      "title":  "Arbeit und Studium",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6075,
+                      "sha256":  "0d9dda16c63158a5f754590512426a3ae33b39b9495340ba2aa984fff96bf954",
+                      "url":  "packs/esen-arbeit-und-studium-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-arztbesuch",
+                      "kind":  "themeset",
+                      "title":  "Arztbesuch",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6388,
+                      "sha256":  "52d7afaae5de69a7a8e9043ee84c60efb04301840a381dd8066a4bf7b884783c",
+                      "url":  "packs/esen-arztbesuch-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-assessoirs",
+                      "kind":  "themeset",
+                      "title":  "Assessoirs",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6202,
+                      "sha256":  "d3980b7dac4864a5a4b54c9cabd0857b6d93769d239f5504f71969814feab3b7",
+                      "url":  "packs/esen-assessoirs-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-charaktereigenschaften",
+                      "kind":  "themeset",
+                      "title":  "Charaktereigenschaften",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5976,
+                      "sha256":  "70b439d7a8dc3f42eb2d8d472f3bdecb1cc809e822813d50796a4c149eeba11a",
+                      "url":  "packs/esen-charaktereigenschaften-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-einkaufen",
+                      "kind":  "themeset",
+                      "title":  "Einkaufen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6451,
+                      "sha256":  "a2d9c7d10ce7672340c96e3a2ce12396318e93f4ccd926250c5cdacb5c0ba567",
+                      "url":  "packs/esen-einkaufen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-emotionen",
+                      "kind":  "themeset",
+                      "title":  "Emotionen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6376,
+                      "sha256":  "5e17873770285f51899c84b6b5bee6d89e2348d8d7fdc0039c874e68ea84b9eb",
+                      "url":  "packs/esen-emotionen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-familie-und-freunde",
+                      "kind":  "themeset",
+                      "title":  "Familie und Freunde",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5991,
+                      "sha256":  "e8484f52d74e166503f6a2a599129122db81d37f5cc8f646a5d011ae81c8d857",
+                      "url":  "packs/esen-familie-und-freunde-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-farben",
+                      "kind":  "themeset",
+                      "title":  "Farben",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5845,
+                      "sha256":  "0fa8cc9211e6c617313c9ca04c103223eee8efb0642efd86aaca97893fd9c6b2",
+                      "url":  "packs/esen-farben-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-frageworter",
+                      "kind":  "themeset",
+                      "title":  "Fragewörter",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5839,
+                      "sha256":  "6a4d650d0032c202d8ec7ca06947b832e5e11eeff3c7810b232743aef51d6812",
+                      "url":  "packs/esen-frageworter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-getranke",
+                      "kind":  "themeset",
+                      "title":  "Getränke",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6117,
+                      "sha256":  "9a145bd4ae5efd36df57f1029068c2927ccc180f9627d442248b180a9de3357e",
+                      "url":  "packs/esen-getranke-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-hotel",
+                      "kind":  "themeset",
+                      "title":  "Hotel",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6593,
+                      "sha256":  "31224524222d8cc850a00a162adb9ac166d07978cf7a69d62480f924c31eb339",
+                      "url":  "packs/esen-hotel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-kleidung",
+                      "kind":  "themeset",
+                      "title":  "Kleidung",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6086,
+                      "sha256":  "e089ba6798cfc9c72a4d6fa3ef8202236ee0b01ca857375eba2ea87062fac596",
+                      "url":  "packs/esen-kleidung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-kochen-backen",
+                      "kind":  "themeset",
+                      "title":  "Kochen Backen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6282,
+                      "sha256":  "f4035102ef094c33c5900e0f0d1cc81a38b5f01d51275ab7620cc6c7a7f863b7",
+                      "url":  "packs/esen-kochen-backen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-korper",
+                      "kind":  "themeset",
+                      "title":  "Körper",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5870,
+                      "sha256":  "6a95170d31edc49e51cc585201ac4904365a5f44d607853b849a965fdda56f85",
+                      "url":  "packs/esen-korper-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-lebensmittel",
+                      "kind":  "themeset",
+                      "title":  "Lebensmittel",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5965,
+                      "sha256":  "937e6a6534b10617c5c027348f45a4827cdacd8999a03c775bd19de52b50c2d6",
+                      "url":  "packs/esen-lebensmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-musik-und-kultur",
+                      "kind":  "themeset",
+                      "title":  "Musik und Kultur",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6099,
+                      "sha256":  "372243b4bd3e01b7e1ffdce04abd2a25b8a2d718dba47840b05465d1b889cf6a",
+                      "url":  "packs/esen-musik-und-kultur-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-natur-und-wetter",
+                      "kind":  "themeset",
+                      "title":  "Natur und Wetter",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6056,
+                      "sha256":  "06bef65210b3ad8619196b7c0e32baf8d6980b2499770e872e58526c591c888b",
+                      "url":  "packs/esen-natur-und-wetter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-obst-und-gemuse",
+                      "kind":  "themeset",
+                      "title":  "Obst und Gemüse",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6169,
+                      "sha256":  "f5d1f28b4a7f96587783736ab37d0e8e881a74e8ee25a3cd991be84319ecea3e",
+                      "url":  "packs/esen-obst-und-gemuse-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-personenbeschreibungen",
+                      "kind":  "themeset",
+                      "title":  "Personenbeschreibungen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6003,
+                      "sha256":  "ef980c254d3d9cebe74f9e1590d780d232e1136e7bb81ec0c5992ca1e3e14ba6",
+                      "url":  "packs/esen-personenbeschreibungen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-praposition",
+                      "kind":  "themeset",
+                      "title":  "Präposition",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5877,
+                      "sha256":  "4ca8057cf182df8ec82293bf48c71bf739c4df9b0f45435a50769f865c687602",
+                      "url":  "packs/esen-praposition-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-reise-und-urlaub",
+                      "kind":  "themeset",
+                      "title":  "Reise und Urlaub",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6400,
+                      "sha256":  "5c7da3bc7677423a8f680918760daf6f9c4d6b25157bbdd936257bad765ae00e",
+                      "url":  "packs/esen-reise-und-urlaub-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-restaurant",
+                      "kind":  "themeset",
+                      "title":  "Restaurant",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6130,
+                      "sha256":  "621b58d4102739414393c193dfcfac1d8c0f16f729085e759b23caee106cd34f",
+                      "url":  "packs/esen-restaurant-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-schule",
+                      "kind":  "themeset",
+                      "title":  "Schule",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6105,
+                      "sha256":  "622944dd64d49ebf74f8b0ed4f7c0d1c3e1e7eb23cb77e9b935064017d6d8c5b",
+                      "url":  "packs/esen-schule-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-sport-und-freizeit",
+                      "kind":  "themeset",
+                      "title":  "Sport und Freizeit",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6055,
+                      "sha256":  "ef93b4136aafa4c6939737ad9ee6a7e7180c140cb9030fcd89b6309454b30637",
+                      "url":  "packs/esen-sport-und-freizeit-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-stadt",
+                      "kind":  "themeset",
+                      "title":  "Stadt",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6332,
+                      "sha256":  "fe87cc4998fc1922b66b24dfac8956df6922be7bccc1ae2c87e1ccb27e084b6e",
+                      "url":  "packs/esen-stadt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-telefon-und-internet",
+                      "kind":  "themeset",
+                      "title":  "Telefon und Internet",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6232,
+                      "sha256":  "fce4729531774271fe6d49da700cad79c7056336181f4dc5a40d50382bf977f5",
+                      "url":  "packs/esen-telefon-und-internet-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-textarten",
+                      "kind":  "themeset",
+                      "title":  "Textarten",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6227,
+                      "sha256":  "1a31b1428eb5f5f1b4ba2e7ecd0e090383cb73436e5e35b8a7f6af3b0966d563",
+                      "url":  "packs/esen-textarten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-tierwelt",
+                      "kind":  "themeset",
+                      "title":  "Tierwelt",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5950,
+                      "sha256":  "5ffb5ca1864ab3875663c5406a429b6afe32da0fc0ac6cf3d2a7cb4d4c9fd2a3",
+                      "url":  "packs/esen-tierwelt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-transportmittel",
+                      "kind":  "themeset",
+                      "title":  "Transportmittel",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  29,
+                      "sizeBytes":  6175,
+                      "sha256":  "016ec43c92769aeb237edc976b70288cbbc75245e766bcdeed1ac891925ed20c",
+                      "url":  "packs/esen-transportmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-verben-alltag",
+                      "kind":  "themeset",
+                      "title":  "Verben Alltag",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6109,
+                      "sha256":  "218d57da66d922e356f5f073f833a9b265784fe9b8c22862befd6889820830f5",
+                      "url":  "packs/esen-verben-alltag-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-verben-bewegung",
+                      "kind":  "themeset",
+                      "title":  "Verben Bewegung",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5938,
+                      "sha256":  "a714df43b35f73473d8ab76af12a29f58c8b5a7a68b20afa2b5e6956f77ef46b",
+                      "url":  "packs/esen-verben-bewegung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-verben-kommunikation",
+                      "kind":  "themeset",
+                      "title":  "Verben Kommunikation",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5912,
+                      "sha256":  "1977b9980b841fe9881115a9b95bc7159b13e941ee0bb91a15be8bdaee702152",
+                      "url":  "packs/esen-verben-kommunikation-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-verkehr",
+                      "kind":  "themeset",
+                      "title":  "Verkehr",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6172,
+                      "sha256":  "911a1f2e8ca1517d5ee8a23982ed929587b29c2206c56b22dac6d643b2fc6550",
+                      "url":  "packs/esen-verkehr-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-wochen-monate-feste",
+                      "kind":  "themeset",
+                      "title":  "Wochen Monate Feste",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6136,
+                      "sha256":  "c59d13dd16f2b654d383a8bd690f85d30420bcfef0d3d78c3486829c45d0513f",
+                      "url":  "packs/esen-wochen-monate-feste-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-wohnungseinrichtung",
+                      "kind":  "themeset",
+                      "title":  "Wohnungseinrichtung",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  31,
+                      "sizeBytes":  6355,
+                      "sha256":  "83270b6c33e590b464a19ae38e485610b85ff5a4cd4f9f050ceb45ea71a6b408",
+                      "url":  "packs/esen-wohnungseinrichtung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-zahlen",
+                      "kind":  "themeset",
+                      "title":  "Zahlen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5693,
+                      "sha256":  "5f3ec7fa960c68d16a397a32767a06a5d4afa66a20cf47a19abe81c7d551c459",
+                      "url":  "packs/esen-zahlen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "esen-zeiten",
+                      "kind":  "themeset",
+                      "title":  "Zeiten",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5959,
+                      "sha256":  "18567fd76c283d354305cf0abf2a67b4556d85cf22ed9298a3e9d13b69fca195",
+                      "url":  "packs/esen-zeiten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-familie-und-freunde",
+                      "kind":  "themeset",
+                      "title":  "Familie und Freunde",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6167,
+                      "sha256":  "babe03a35b6e45342e608e62f989d11ddcb8814ef0518ca4a8577cbcb01e9775",
+                      "url":  "packs/es-familie-und-freunde-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-farben",
+                      "kind":  "themeset",
+                      "title":  "Farben",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5888,
+                      "sha256":  "8d162cdd1c290a37625ed31c7182cc5ebcee55c4d8e5d0c0e6f60eb20f8fdaa8",
+                      "url":  "packs/es-farben-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-frageworter",
+                      "kind":  "themeset",
+                      "title":  "Fragewörter",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5866,
+                      "sha256":  "514e2544545e14c560f6be917a65af8b860f8e89024ca001a81b44a7cce9ec9d",
+                      "url":  "packs/es-frageworter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-getranke",
+                      "kind":  "themeset",
+                      "title":  "Getränke",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6309,
+                      "sha256":  "f12a8ebc75afd4fe5f0aaefe9e2cf8eea5596f430c81a59d80fea1149e7af387",
+                      "url":  "packs/es-getranke-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-hotel",
+                      "kind":  "themeset",
+                      "title":  "Hotel",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6748,
+                      "sha256":  "e96ac95716f5509c712afe4367f5f49947a1f7b1ebb8163a782daf1f95020d83",
+                      "url":  "packs/es-hotel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-kleidung",
+                      "kind":  "themeset",
+                      "title":  "Kleidung",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6243,
+                      "sha256":  "38e9fea80f90c472db0d97c845617b917770b0704d3ba5d6a413f7298e823119",
+                      "url":  "packs/es-kleidung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-kochen-backen",
+                      "kind":  "themeset",
+                      "title":  "Kochen Backen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6870,
+                      "sha256":  "8d531ffa37662e86fedee976c7c785510d9f29d7a04ebb9a92e2d2a858b433b9",
+                      "url":  "packs/es-kochen-backen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-korper",
+                      "kind":  "themeset",
+                      "title":  "Körper",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6008,
+                      "sha256":  "c1c3fcd148ece98255adf888eb7dd1adf4f050c3f22f1151d12474c257bb1d37",
+                      "url":  "packs/es-korper-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-lebensmittel",
+                      "kind":  "themeset",
+                      "title":  "Lebensmittel",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6094,
+                      "sha256":  "886bf5a7c2b7e86cfa89cbf49fe0753da2953b67bbd7ee93d8aee66df25fb204",
+                      "url":  "packs/es-lebensmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-musik-und-kultur",
+                      "kind":  "themeset",
+                      "title":  "Musik und Kultur",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6283,
+                      "sha256":  "355dc464904429cebf8bb1c6a98890c600fe513d4e666220e328e0f05f408b9f",
+                      "url":  "packs/es-musik-und-kultur-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-natur-und-wetter",
+                      "kind":  "themeset",
+                      "title":  "Natur und Wetter",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6179,
+                      "sha256":  "7a2c959dfbbb5c982de09ebac75a293773a5c1f7f0826cfa46d1e5b0756dee84",
+                      "url":  "packs/es-natur-und-wetter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-obst-und-gemuse",
+                      "kind":  "themeset",
+                      "title":  "Obst und Gemüse",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6294,
+                      "sha256":  "e2b05c32cdeb3642db726e93c1bd2f4deb382ec6316522e717017c134c8494af",
+                      "url":  "packs/es-obst-und-gemuse-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-personenbeschreibungen",
+                      "kind":  "themeset",
+                      "title":  "Personenbeschreibungen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6194,
+                      "sha256":  "c5b2b6332aee62dd4706226440739a25e592962bbb2b95716d48ad35316e2db0",
+                      "url":  "packs/es-personenbeschreibungen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-praposition",
+                      "kind":  "themeset",
+                      "title":  "Präposition",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5997,
+                      "sha256":  "f8a62e0dcfdcc0e59d894fb49bb6fe72847491ac1010d002499e61fe4262fef3",
+                      "url":  "packs/es-praposition-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-reise-und-urlaub",
+                      "kind":  "themeset",
+                      "title":  "Reise und Urlaub",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6541,
+                      "sha256":  "0e60bac78aee6a73afcfa8944dc94f29f0f791a0e97d59af7fb718c78c535455",
+                      "url":  "packs/es-reise-und-urlaub-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-restaurant",
+                      "kind":  "themeset",
+                      "title":  "Restaurant",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6365,
+                      "sha256":  "202c4adebfd62ccc49714f1d40f62e2ff98a9dc2b5162dd8f93a5246bbfb5dda",
+                      "url":  "packs/es-restaurant-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-schule",
+                      "kind":  "themeset",
+                      "title":  "Schule",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6230,
+                      "sha256":  "a2af6530bdbef1118610d493d806367f11dee33a3347e4bf0215884e82ab4237",
+                      "url":  "packs/es-schule-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-sport-und-freizeit",
+                      "kind":  "themeset",
+                      "title":  "Sport und Freizeit",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6185,
+                      "sha256":  "c9ab1def15021371b6889746e00d7f92781b9512bfc30de7ee7ff731e7128205",
+                      "url":  "packs/es-sport-und-freizeit-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-stadt",
+                      "kind":  "themeset",
+                      "title":  "Stadt",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6459,
+                      "sha256":  "9c66e2fe3c8a176321d6fc957028c38d48af27168ee9d6af6acd24b2b9bdc5dc",
+                      "url":  "packs/es-stadt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-telefon-und-internet",
+                      "kind":  "themeset",
+                      "title":  "Telefon und Internet",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6392,
+                      "sha256":  "b14fb644aa3694f31b6028571f12e50ae3d4a647a82c65f4cd95a9e22ac6a9fd",
+                      "url":  "packs/es-telefon-und-internet-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-textarten",
+                      "kind":  "themeset",
+                      "title":  "Textarten",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6381,
+                      "sha256":  "d9a7c1a8ea68efaa3770ec9dd8b700fa6c1b64b9043fb60cd74a49fcc950f4ea",
+                      "url":  "packs/es-textarten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-tierwelt",
+                      "kind":  "themeset",
+                      "title":  "Tierwelt",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6072,
+                      "sha256":  "352897d976743549a7d4faf35f6e3a465afc467c31d5b12ad74a62e8f0e53b75",
+                      "url":  "packs/es-tierwelt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-transportmittel",
+                      "kind":  "themeset",
+                      "title":  "Transportmittel",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  29,
+                      "sizeBytes":  6242,
+                      "sha256":  "c89af2320f92602eec2213ab681d5bffce2448ee0aef57b50df7ee89db936342",
+                      "url":  "packs/es-transportmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-verben-alltag",
+                      "kind":  "themeset",
+                      "title":  "Verben Alltag",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6111,
+                      "sha256":  "88e5d663a76a1920d8f3ce3a6e52998ed25435ad3ac7f3e43a8dee2ff5fc2c3b",
+                      "url":  "packs/es-verben-alltag-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-verben-bewegung",
+                      "kind":  "themeset",
+                      "title":  "Verben Bewegung",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6085,
+                      "sha256":  "3287b9f9da1f86e27bd557a02010fe8f0e03a6b75c2a64a99e26c4580775d260",
+                      "url":  "packs/es-verben-bewegung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-verben-kommunikation",
+                      "kind":  "themeset",
+                      "title":  "Verben Kommunikation",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5967,
+                      "sha256":  "19a503390a822996c3a9d50a0ae174ca5acda13196acb273423cdf08c08df98c",
+                      "url":  "packs/es-verben-kommunikation-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-verkehr",
+                      "kind":  "themeset",
+                      "title":  "Verkehr",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6328,
+                      "sha256":  "130e47c3d4bc63dff091197fe30305ca9e50d267f4fdf7ea6f82fe1995f3dc05",
+                      "url":  "packs/es-verkehr-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-wochen-monate-feste",
+                      "kind":  "themeset",
+                      "title":  "Wochen Monate Feste",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6215,
+                      "sha256":  "070f3fd9ef2a08bf37cf9aa762a8eb96181272ab3f9d4e382035111bf91ee8e5",
+                      "url":  "packs/es-wochen-monate-feste-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-wohnungseinrichtung",
+                      "kind":  "themeset",
+                      "title":  "Wohnungseinrichtung",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  31,
+                      "sizeBytes":  6474,
+                      "sha256":  "52439990f0b3615beab1baabe626cc59e3e612bc2718e7e74c7e5ace263bcd2d",
+                      "url":  "packs/es-wohnungseinrichtung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-zahlen",
+                      "kind":  "themeset",
+                      "title":  "Zahlen",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5609,
+                      "sha256":  "c29e0e668cc3aeba4af02f7508a3b0ea251816dd461ed8167b71386d9cac28eb",
+                      "url":  "packs/es-zahlen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "es-zeiten",
+                      "kind":  "themeset",
+                      "title":  "Zeiten",
+                      "sourceLanguage":  "Spanisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5992,
+                      "sha256":  "54095ede7f5b77f16cac858be1defbec1e82fa39c4bc1ee40b29f935b8aaced4",
+                      "url":  "packs/es-zeiten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-adjektive",
+                      "kind":  "themeset",
+                      "title":  "Adjektive",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5704,
+                      "sha256":  "89730aa7212104a2ec7c8b731c8d0b06a97eeae52fe7031d8b8ffbab4dd7464e",
+                      "url":  "packs/fr-adjektive-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-adverbien",
+                      "kind":  "themeset",
+                      "title":  "Adverbien",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5975,
+                      "sha256":  "069f16d0979189a7db66f3babecf0ef751eb457e645d77d2bfd170afd4b8ea0f",
+                      "url":  "packs/fr-adverbien-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-alltag-routine",
+                      "kind":  "themeset",
+                      "title":  "Alltag Routine",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6996,
+                      "sha256":  "a28c1182f25bb0c6d8c2a106fe4ce9f9ceb1ae97f14a3d4a2717ad0c046a7d7d",
+                      "url":  "packs/fr-alltag-routine-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-arbeit-und-studium",
+                      "kind":  "themeset",
+                      "title":  "Arbeit und Studium",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6544,
+                      "sha256":  "8412d2c22754f9c764716cbc3dd648fdf314e47dda6b420bd162c0f9986cd05b",
+                      "url":  "packs/fr-arbeit-und-studium-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-arztbesuch",
+                      "kind":  "themeset",
+                      "title":  "Arztbesuch",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6707,
+                      "sha256":  "fd0a8d6c204cd1d7d5b2151958a366fdd7456d8ff3a03e141d00c87c6f3f9cc8",
+                      "url":  "packs/fr-arztbesuch-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-assessoirs",
+                      "kind":  "themeset",
+                      "title":  "Assessoirs",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6729,
+                      "sha256":  "5204050f60d490ae31dabb64efa0ec64c1ea3092c098fa6356dfa642e4146638",
+                      "url":  "packs/fr-assessoirs-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-charaktereigenschaften",
+                      "kind":  "themeset",
+                      "title":  "Charaktereigenschaften",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6188,
+                      "sha256":  "6708540395c91abbc15f70afe89bdd57cd693df23086a84b2adf947dddea8736",
+                      "url":  "packs/fr-charaktereigenschaften-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-einkaufen",
+                      "kind":  "themeset",
+                      "title":  "Einkaufen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6789,
+                      "sha256":  "4c90036b001f548b231b48923985db88ac357b822f54ae7ecf67dfe10e60f004",
+                      "url":  "packs/fr-einkaufen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-emotionen",
+                      "kind":  "themeset",
+                      "title":  "Emotionen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6866,
+                      "sha256":  "a24c17644e4b9c273e86fd536e907295d5e11ffaf92d85b934f3afbdc2436466",
+                      "url":  "packs/fr-emotionen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-adjektive",
+                      "kind":  "themeset",
+                      "title":  "Adjektive",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5682,
+                      "sha256":  "f21cd8cfff1170140d1b66e5f99e203342895308f6ab1efd0b542cf11cb309c9",
+                      "url":  "packs/fren-adjektive-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-adverbien",
+                      "kind":  "themeset",
+                      "title":  "Adverbien",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5967,
+                      "sha256":  "05643cf1b217a6bfc53f1c254e85cdd356161cf7fd6a1b16f8bbff0f24206cba",
+                      "url":  "packs/fren-adverbien-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-alltag-routine",
+                      "kind":  "themeset",
+                      "title":  "Alltag Routine",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6772,
+                      "sha256":  "7fd3ecada6c50a0f6abf939f1d2c5945930002f035820f643bd129447e7482a8",
+                      "url":  "packs/fren-alltag-routine-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-arbeit-und-studium",
+                      "kind":  "themeset",
+                      "title":  "Arbeit und Studium",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6294,
+                      "sha256":  "a4ba0926e32f4f389e2948db8e2302d6f788782beba3d7a2d05421bb70265904",
+                      "url":  "packs/fren-arbeit-und-studium-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-arztbesuch",
+                      "kind":  "themeset",
+                      "title":  "Arztbesuch",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6588,
+                      "sha256":  "36d40b0f890c27c0e447a922b23dc831ff83c9a676e68ab90b1a9accc4b7ed1a",
+                      "url":  "packs/fren-arztbesuch-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-assessoirs",
+                      "kind":  "themeset",
+                      "title":  "Assessoirs",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6467,
+                      "sha256":  "566358388986ab1f2a6696564973f1b879e9b70c1f15be8d525ee8f22e24ba62",
+                      "url":  "packs/fren-assessoirs-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-charaktereigenschaften",
+                      "kind":  "themeset",
+                      "title":  "Charaktereigenschaften",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6127,
+                      "sha256":  "a13bba0cc1893443d407e812b59185b67cc15f48da04b1d4136f5b4a66d25600",
+                      "url":  "packs/fren-charaktereigenschaften-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-einkaufen",
+                      "kind":  "themeset",
+                      "title":  "Einkaufen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6374,
+                      "sha256":  "62fb601b2d5128147e96dc05f9ba3b33e16b1ec5c5743c72c3b9c66d5ff81ecf",
+                      "url":  "packs/fren-einkaufen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-emotionen",
+                      "kind":  "themeset",
+                      "title":  "Emotionen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6436,
+                      "sha256":  "0c07dafba8653ad3bfb37aca8fa9392bf6efce2c5806e8ee1639682a844c5b05",
+                      "url":  "packs/fren-emotionen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-familie-und-freunde",
+                      "kind":  "themeset",
+                      "title":  "Familie und Freunde",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6284,
+                      "sha256":  "1f8b4810b064d9b357913e0a34046fa20c5a40699f8ebdf3d77ba82b0c1d58b5",
+                      "url":  "packs/fren-familie-und-freunde-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-farben",
+                      "kind":  "themeset",
+                      "title":  "Farben",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5884,
+                      "sha256":  "eae7d7cff15406db1ba5de41e4e78bbb1b7ba09d69d4ffca8c68b5ebecffbf66",
+                      "url":  "packs/fren-farben-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-frageworter",
+                      "kind":  "themeset",
+                      "title":  "Fragewörter",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5835,
+                      "sha256":  "4b027b6d8e0ac9cab66edabaff6677c33b1e7bbaa8c95ec0dc72b169b1add8fa",
+                      "url":  "packs/fren-frageworter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-getranke",
+                      "kind":  "themeset",
+                      "title":  "Getränke",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6159,
+                      "sha256":  "c1bcda2c8ae5ebcab9cb89e74932eaed59cfdd41a8ce44d7492dc1956a4fa5d1",
+                      "url":  "packs/fren-getranke-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-hotel",
+                      "kind":  "themeset",
+                      "title":  "Hotel",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6637,
+                      "sha256":  "3911c81afd8ef7552074f8358c3b72f46dd37e665156d78501870ac901a0f8db",
+                      "url":  "packs/fren-hotel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-kleidung",
+                      "kind":  "themeset",
+                      "title":  "Kleidung",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6182,
+                      "sha256":  "2f9d1bcb81e24ed6eab0c9949f103c351343874c09f82c6f2dcac307004d3e89",
+                      "url":  "packs/fren-kleidung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-kochen-backen",
+                      "kind":  "themeset",
+                      "title":  "Kochen Backen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6388,
+                      "sha256":  "1cc4eb1d24f86e60a7f670b2412acacc518bd44161eb10f97bd657c7a3e7ad77",
+                      "url":  "packs/fren-kochen-backen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-korper",
+                      "kind":  "themeset",
+                      "title":  "Körper",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6030,
+                      "sha256":  "2abe3119d5f1b5b79c43541931dcc23f68421530e9338b7612774557da82bb6c",
+                      "url":  "packs/fren-korper-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-lebensmittel",
+                      "kind":  "themeset",
+                      "title":  "Lebensmittel",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6080,
+                      "sha256":  "68190d66913c017f090e67e840b776c5b769eef093d72d4d0dad2759bfdd2d70",
+                      "url":  "packs/fren-lebensmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-musik-und-kultur",
+                      "kind":  "themeset",
+                      "title":  "Musik und Kultur",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6260,
+                      "sha256":  "ee7791af30aa5f11060de0d92a8cd6b2555bfad4e4f88d4ee7cc2d4980cadd89",
+                      "url":  "packs/fren-musik-und-kultur-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-natur-und-wetter",
+                      "kind":  "themeset",
+                      "title":  "Natur und Wetter",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6188,
+                      "sha256":  "581ab498acd88ada033fb9c701f26f6991cbeb8c91d17fb3f527e634450d67ca",
+                      "url":  "packs/fren-natur-und-wetter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-obst-und-gemuse",
+                      "kind":  "themeset",
+                      "title":  "Obst und Gemüse",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6314,
+                      "sha256":  "328056e7ddc1630a8a364c2d7233db2ac85cdb3477df46d63649f13e54334921",
+                      "url":  "packs/fren-obst-und-gemuse-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-personenbeschreibungen",
+                      "kind":  "themeset",
+                      "title":  "Personenbeschreibungen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6130,
+                      "sha256":  "755873bfec14e384e329dec73e95a8c4b20e8f4dd433ac910038bf3628e01be5",
+                      "url":  "packs/fren-personenbeschreibungen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-praposition",
+                      "kind":  "themeset",
+                      "title":  "Präposition",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5945,
+                      "sha256":  "98a4990a784e551a764d6e34c19d95354f1774f8722d95caf37e086472ae7964",
+                      "url":  "packs/fren-praposition-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-reise-und-urlaub",
+                      "kind":  "themeset",
+                      "title":  "Reise und Urlaub",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6494,
+                      "sha256":  "2acf40cfa73789b94154f4d7c2378016abe8e7d69d4a49c680b83f6ed845b77a",
+                      "url":  "packs/fren-reise-und-urlaub-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-restaurant",
+                      "kind":  "themeset",
+                      "title":  "Restaurant",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6307,
+                      "sha256":  "7fdf786d690963982185f0d75313a9e82a8f01edfa012822e66a1c60bb749677",
+                      "url":  "packs/fren-restaurant-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-schule",
+                      "kind":  "themeset",
+                      "title":  "Schule",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6197,
+                      "sha256":  "80729fbeed7f833a12db0282a0558f7a6251fb0eb1f7762a308a4e6a8c820263",
+                      "url":  "packs/fren-schule-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-sport-und-freizeit",
+                      "kind":  "themeset",
+                      "title":  "Sport und Freizeit",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6209,
+                      "sha256":  "1a205973bcffeb5e137bb31a73ee6e5adccbe901272266d7205647348f8114ba",
+                      "url":  "packs/fren-sport-und-freizeit-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-stadt",
+                      "kind":  "themeset",
+                      "title":  "Stadt",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6427,
+                      "sha256":  "1679c05faba51be8150374a12cd084ba806dcb9cbf910352bcc6233fd2b594db",
+                      "url":  "packs/fren-stadt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-telefon-und-internet",
+                      "kind":  "themeset",
+                      "title":  "Telefon und Internet",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6439,
+                      "sha256":  "c3469996227863c1844eda82a1ca855142b3c73b5c3b24a2bae65416de90c709",
+                      "url":  "packs/fren-telefon-und-internet-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-textarten",
+                      "kind":  "themeset",
+                      "title":  "Textarten",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6304,
+                      "sha256":  "157e3dc32d8febd5bb4dcf2db92c42c74654b2735fcd45609ec7e0581ec5f4d4",
+                      "url":  "packs/fren-textarten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-tierwelt",
+                      "kind":  "themeset",
+                      "title":  "Tierwelt",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6059,
+                      "sha256":  "142ed0dc021ff192ea19b25c8d1f93b3843bcc2b36933bdc5f8c9ccdd093c134",
+                      "url":  "packs/fren-tierwelt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-transportmittel",
+                      "kind":  "themeset",
+                      "title":  "Transportmittel",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  29,
+                      "sizeBytes":  6228,
+                      "sha256":  "1fc0c7afda300c3d4216dad958105d172cf936f4e7cbbd0fe98e014a4d929a0c",
+                      "url":  "packs/fren-transportmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-verben-alltag",
+                      "kind":  "themeset",
+                      "title":  "Verben Alltag",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6368,
+                      "sha256":  "cbb7a114e58a3d7947960491a9c1aa936392d56a31695081905fd7a20f9d14b0",
+                      "url":  "packs/fren-verben-alltag-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-verben-bewegung",
+                      "kind":  "themeset",
+                      "title":  "Verben Bewegung",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6064,
+                      "sha256":  "effe63c2555bde8bac7fa4124a35facfa5dd40b9d2130fa2d701daebd31ca079",
+                      "url":  "packs/fren-verben-bewegung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-verben-kommunikation",
+                      "kind":  "themeset",
+                      "title":  "Verben Kommunikation",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6177,
+                      "sha256":  "1f2e1ffbdcaa70825aa55148b0290e8330bdf22d64c753acffb9447c1cc5f425",
+                      "url":  "packs/fren-verben-kommunikation-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-verkehr",
+                      "kind":  "themeset",
+                      "title":  "Verkehr",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6297,
+                      "sha256":  "b2a35c7e0063ffa109454aeabb42823f26c3327737a446e896d90783edc3c92a",
+                      "url":  "packs/fren-verkehr-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-wochen-monate-feste",
+                      "kind":  "themeset",
+                      "title":  "Wochen Monate Feste",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6224,
+                      "sha256":  "64189e13c0f4bcbd652644deda756225bf51d578d88046e0b0472464f25b0f85",
+                      "url":  "packs/fren-wochen-monate-feste-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-wohnungseinrichtung",
+                      "kind":  "themeset",
+                      "title":  "Wohnungseinrichtung",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  31,
+                      "sizeBytes":  6535,
+                      "sha256":  "b46cca5728976e6f038d08ddf777383da1696e087c30c6dd6d3bcb680efe8bae",
+                      "url":  "packs/fren-wohnungseinrichtung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-zahlen",
+                      "kind":  "themeset",
+                      "title":  "Zahlen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5780,
+                      "sha256":  "c3dcb1266c44585742beb463f36454b6b8fe6ab405bd44d74cc1e936fbb8aa57",
+                      "url":  "packs/fren-zahlen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fren-zeiten",
+                      "kind":  "themeset",
+                      "title":  "Zeiten",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Englisch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6131,
+                      "sha256":  "a6233e97a6131c08caf34b6ff2b093023fad7f2e204d0fb5b8142e82dd11f73f",
+                      "url":  "packs/fren-zeiten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-familie-und-freunde",
+                      "kind":  "themeset",
+                      "title":  "Familie und Freunde",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6427,
+                      "sha256":  "ac44ba78a914e7560734795e0b2fe8c38601a7e0967742c85c4ce609b59ef254",
+                      "url":  "packs/fr-familie-und-freunde-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-farben",
+                      "kind":  "themeset",
+                      "title":  "Farben",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5971,
+                      "sha256":  "9ce2dc68aa94342e8bea0a8aba156a8b08a7b544166deba5cc173915b71c1e31",
+                      "url":  "packs/fr-farben-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-frageworter",
+                      "kind":  "themeset",
+                      "title":  "Fragewörter",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5879,
+                      "sha256":  "2dd9c091d5a52eab00df2ca1bed7f61fbbbd8e9d88752d2db8576a31a0215260",
+                      "url":  "packs/fr-frageworter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-getranke",
+                      "kind":  "themeset",
+                      "title":  "Getränke",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6402,
+                      "sha256":  "6c34d314b8b08b81dea309bdc3ed01734bec4b83de771c63e63edfb160fdb388",
+                      "url":  "packs/fr-getranke-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-hotel",
+                      "kind":  "themeset",
+                      "title":  "Hotel",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6788,
+                      "sha256":  "384273d5aa751044ed5135fe6743e247e65bab807d5411bee911a0e4b5b1d36d",
+                      "url":  "packs/fr-hotel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-kleidung",
+                      "kind":  "themeset",
+                      "title":  "Kleidung",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6382,
+                      "sha256":  "78be34bdbe404cb262a880614bd3cc963c4d7461f086c379f6be51da7df7cd73",
+                      "url":  "packs/fr-kleidung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-kochen-backen",
+                      "kind":  "themeset",
+                      "title":  "Kochen Backen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6987,
+                      "sha256":  "4b4257238f1bf788af0abd8fb8d7755edfe29aaa8b60ccace346c9c022029f50",
+                      "url":  "packs/fr-kochen-backen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-korper",
+                      "kind":  "themeset",
+                      "title":  "Körper",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6160,
+                      "sha256":  "cb458752fe7c47d32a14bdbfbf21a299e81088d83506746808d9092faade6ef7",
+                      "url":  "packs/fr-korper-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-lebensmittel",
+                      "kind":  "themeset",
+                      "title":  "Lebensmittel",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6224,
+                      "sha256":  "e2af968986f6fa7dbbc74e26e916d442db27f44799bb15527913b75095f3dd1a",
+                      "url":  "packs/fr-lebensmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-musik-und-kultur",
+                      "kind":  "themeset",
+                      "title":  "Musik und Kultur",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6452,
+                      "sha256":  "4176e38d3a7e01aab63c55c55d17ef2e9ce8456a2efe964a3e6c160a4071fc8f",
+                      "url":  "packs/fr-musik-und-kultur-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-natur-und-wetter",
+                      "kind":  "themeset",
+                      "title":  "Natur und Wetter",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6318,
+                      "sha256":  "0a98eb6739b85865700d8e72cb00f61c26bf0d1e7eaaff535bcc51ea19d6dbf2",
+                      "url":  "packs/fr-natur-und-wetter-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-obst-und-gemuse",
+                      "kind":  "themeset",
+                      "title":  "Obst und Gemüse",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6426,
+                      "sha256":  "adc512cc57dcb37c117afb05bdb0c5fd3d2a29214e1a8227b185687460af2267",
+                      "url":  "packs/fr-obst-und-gemuse-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-personenbeschreibungen",
+                      "kind":  "themeset",
+                      "title":  "Personenbeschreibungen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6335,
+                      "sha256":  "85fdb1ca4b0a17e11fcdc97641c99b939b3a3b94d27854cff6d8538ca8f50593",
+                      "url":  "packs/fr-personenbeschreibungen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-praposition",
+                      "kind":  "themeset",
+                      "title":  "Präposition",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6103,
+                      "sha256":  "a12d0cbef8f8bbcc3bae14d83203b6635fb7123233126e1a4e8d3f38c36a230e",
+                      "url":  "packs/fr-praposition-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-reise-und-urlaub",
+                      "kind":  "themeset",
+                      "title":  "Reise und Urlaub",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6652,
+                      "sha256":  "7cfb99e00a0d9a0db4d687126f35f7bb846d89b7a8b8c283c414a4c00b0dfee3",
+                      "url":  "packs/fr-reise-und-urlaub-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-restaurant",
+                      "kind":  "themeset",
+                      "title":  "Restaurant",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6563,
+                      "sha256":  "5b3172812a42d70ee5359e4a0678979cff9a675fe72413f06a24c3183e80bf9a",
+                      "url":  "packs/fr-restaurant-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-schule",
+                      "kind":  "themeset",
+                      "title":  "Schule",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6322,
+                      "sha256":  "648d46098fafe26f448e8475869e816922dcb410a51437e822e84209317f794d",
+                      "url":  "packs/fr-schule-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-sport-und-freizeit",
+                      "kind":  "themeset",
+                      "title":  "Sport und Freizeit",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6330,
+                      "sha256":  "058f3b4268fc6a213ec487b50d75c0ecef062daa779cb8eaf5f997e9795fb863",
+                      "url":  "packs/fr-sport-und-freizeit-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-stadt",
+                      "kind":  "themeset",
+                      "title":  "Stadt",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6543,
+                      "sha256":  "ee390c4f16493842774ae923c737fb6b8a0731a551972c77f4395a08436ee0d3",
+                      "url":  "packs/fr-stadt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-telefon-und-internet",
+                      "kind":  "themeset",
+                      "title":  "Telefon und Internet",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6587,
+                      "sha256":  "c5fb806db84140d1f8261efeef382f5161959236435187345f1180d12b3d3f4e",
+                      "url":  "packs/fr-telefon-und-internet-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-textarten",
+                      "kind":  "themeset",
+                      "title":  "Textarten",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6437,
+                      "sha256":  "3d13dd03dd6a02fb3209a555400e55762f726d03974095358d5a2c203bae1603",
+                      "url":  "packs/fr-textarten-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-tierwelt",
+                      "kind":  "themeset",
+                      "title":  "Tierwelt",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6191,
+                      "sha256":  "815bb438e76741955031990343ddfe381ca342a0874297662f93f5a274bfd5d9",
+                      "url":  "packs/fr-tierwelt-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-transportmittel",
+                      "kind":  "themeset",
+                      "title":  "Transportmittel",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  29,
+                      "sizeBytes":  6297,
+                      "sha256":  "741233b4c95f6168ba590deb4867165e1e6e3946da36d170e2ba098997cd7d47",
+                      "url":  "packs/fr-transportmittel-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-verben-alltag",
+                      "kind":  "themeset",
+                      "title":  "Verben Alltag",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6378,
+                      "sha256":  "9c602ea46365a5c81c0eddf48459f59ab21074c6bf5539c6c8ca31eaabed095a",
+                      "url":  "packs/fr-verben-alltag-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-verben-bewegung",
+                      "kind":  "themeset",
+                      "title":  "Verben Bewegung",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6254,
+                      "sha256":  "b0238e1f2a669ae19d1ad126fbe30af1e9ab7557cfcb88698e473a5b2d8bfb8c",
+                      "url":  "packs/fr-verben-bewegung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-verben-kommunikation",
+                      "kind":  "themeset",
+                      "title":  "Verben Kommunikation",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6213,
+                      "sha256":  "b674e1644c5f3d7affbaeac4fe465e873c916fdc4c32543fc0ba18cddae50774",
+                      "url":  "packs/fr-verben-kommunikation-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-verkehr",
+                      "kind":  "themeset",
+                      "title":  "Verkehr",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6446,
+                      "sha256":  "8e319d72e5526ed85e252ae83d3e355aa7574aa65c80480f3dfbc4df893b3cd5",
+                      "url":  "packs/fr-verkehr-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-wochen-monate-feste",
+                      "kind":  "themeset",
+                      "title":  "Wochen Monate Feste",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6303,
+                      "sha256":  "861af494e3af59936df7bf949b59043e93d10d9cc9a64fe215ab3eecedfe5f6c",
+                      "url":  "packs/fr-wochen-monate-feste-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-wohnungseinrichtung",
+                      "kind":  "themeset",
+                      "title":  "Wohnungseinrichtung",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  31,
+                      "sizeBytes":  6621,
+                      "sha256":  "b653ec6a2e3d9d06dafb95c16c5f46ac024fcd7a0ceed705782cfa171f228ebb",
+                      "url":  "packs/fr-wohnungseinrichtung-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-zahlen",
+                      "kind":  "themeset",
+                      "title":  "Zahlen",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  5809,
+                      "sha256":  "4926af31cd5f96a77627ebe78b7a9e85da10ee906228567ebb9438ad5b0dee8f",
+                      "url":  "packs/fr-zahlen-v1.json",
+                      "tags":  [
+
+                               ]
+                  },
+                  {
+                      "id":  "fr-zeiten",
+                      "kind":  "themeset",
+                      "title":  "Zeiten",
+                      "sourceLanguage":  "Französisch",
+                      "targetLanguage":  "Deutsch",
+                      "packVersion":  1,
+                      "entryCount":  30,
+                      "sizeBytes":  6152,
+                      "sha256":  "93970edfb379ce81ef71feb1894ef7a8ccc6a9367813bc079409f83d026ee2c9",
+                      "url":  "packs/fr-zeiten-v1.json",
+                      "tags":  [
+
+                               ]
+                  }
+              ]
+}

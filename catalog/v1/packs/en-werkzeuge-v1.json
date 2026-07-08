@@ -1,0 +1,24 @@
+{
+  "id": "en-werkzeuge",
+  "language": "Englisch",
+  "sourceLanguage": "Englisch",
+  "targetLanguage": "Deutsch",
+  "title": "Werkzeuge",
+  "entries": [
+    { "source": "hammer", "target": "der Hammer", "example": "He hit the nail with a hammer.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "screwdriver", "target": "der Schraubenzieher", "example": "Use a screwdriver to tighten the screw.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "screw", "target": "die Schraube", "example": "The screw is too long.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "nail", "target": "der Nagel", "example": "The nail bent when I hit it.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "saw", "target": "die Säge", "example": "The saw cuts through wood easily.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "drill", "target": "die Bohrmaschine", "example": "The drill needs a new battery.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "wrench", "target": "der Schraubenschlüssel", "example": "I need a wrench for this bolt.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "pliers", "target": "die Zange", "example": "Grab the wire with the pliers.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "tape measure", "target": "das Maßband", "example": "Check the length with a tape measure.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "level", "target": "die Wasserwaage", "example": "Use a level to hang the shelf straight.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "toolbox", "target": "der Werkzeugkasten", "example": "The toolbox is under the bench.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "sandpaper", "target": "das Schleifpapier", "example": "Smooth the edge with sandpaper.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "chisel", "target": "der Meißel", "example": "He carved the wood with a chisel.", "pos": "Substantiv", "notes": "", "tags": "" },
+    { "source": "nut", "target": "die Mutter", "example": "Tighten the nut onto the bolt.", "pos": "Substantiv", "notes": "Technik-Kontext: 'nut' = Mutter (Schraube), nicht die Nuss.", "tags": "" },
+    { "source": "bolt", "target": "der Bolzen", "example": "The bolt holds the two plates together.", "pos": "Substantiv", "notes": "", "tags": "" }
+  ]
+}
